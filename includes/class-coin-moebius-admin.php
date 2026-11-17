@@ -225,6 +225,10 @@ final class Coin_Moebius_Admin {
 					<?php wp_nonce_field( 'coin_moebius_connect' ); ?>
 					<?php submit_button( __( 'Connect to Coin Moebius', 'coin-moebius-buy-button' ), 'primary', 'submit', false ); ?>
 				</form>
+				<p>
+					<?php esc_html_e( 'New to Coin Moebius?', 'coin-moebius-buy-button' ); ?>
+					<a href="<?php echo esc_url( trailingslashit( COIN_MOEBIUS_APP_URL ) . 'signup' ); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Create your account', 'coin-moebius-buy-button' ); ?></a><?php esc_html_e( ', then come back here to connect.', 'coin-moebius-buy-button' ); ?>
+				</p>
 				<?php self::manual_section(); ?>
 			<?php endif; ?>
 		</div>

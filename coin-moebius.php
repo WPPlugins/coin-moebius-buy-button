@@ -3,7 +3,7 @@
  * Plugin Name:       Coin Moebius Buy Button
  * Plugin URI:        https://www.coinmoebius.com/with/wordpress
  * Description:       Sell from any page with the Coin Moebius buy button and cart. Take cards, crypto, and gold with one button.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Author:            Coin Moebius
@@ -17,7 +17,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'COIN_MOEBIUS_VERSION', '1.0.0' );
+define( 'COIN_MOEBIUS_VERSION', '1.0.1' );
 define( 'COIN_MOEBIUS_FILE', __FILE__ );
 define( 'COIN_MOEBIUS_DIR', plugin_dir_path( __FILE__ ) );
 define( 'COIN_MOEBIUS_URL', plugin_dir_url( __FILE__ ) );
