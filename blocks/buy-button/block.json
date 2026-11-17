@@ -1,0 +1,23 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "coin-moebius/buy-button",
+  "version": "1.0.0",
+  "title": "Coin Moebius Buy Button",
+  "category": "widgets",
+  "icon": "cart",
+  "description": "A buy button for one of your Coin Moebius products.",
+  "keywords": ["buy", "payment", "checkout", "crypto"],
+  "textdomain": "coin-moebius-buy-button",
+  "attributes": {
+    "product": { "type": "string", "default": "" },
+    "label": { "type": "string", "default": "" }
+  },
+  "supports": {
+    "html": false,
+    "align": ["left", "center", "right"]
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./editor.css",
+  "render": "file:./render.php"
+}

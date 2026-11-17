@@ -1,0 +1,17 @@
+.coin-moebius-editor-button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.65em 1.4em;
+  border-radius: 6px;
+  background: #2b2b2b;
+  color: #ededed;
+  font-weight: 600;
+}
+
+.coin-moebius-editor-note {
+  display: block;
+  margin-top: 0.5em;
+  font-size: 0.85em;
+  opacity: 0.75;
+}

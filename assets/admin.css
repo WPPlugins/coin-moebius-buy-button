@@ -1,0 +1,35 @@
+.coin-moebius-admin .coin-moebius-card {
+  max-width: 860px;
+  margin: 20px 0;
+  padding: 4px 20px 16px;
+  background: #fff;
+  border: 1px solid #c3c4c7;
+  border-radius: 4px;
+}
+
+.coin-moebius-admin .coin-moebius-inline {
+  display: inline-block;
+  margin-right: 8px;
+}
+
+.coin-moebius-admin .coin-moebius-manual {
+  margin-top: 16px;
+}
+
+.coin-moebius-admin .coin-moebius-manual summary {
+  cursor: pointer;
+}
+
+.coin-moebius-admin .coin-moebius-manual label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+
+.coin-moebius-admin .coin-moebius-error {
+  color: #b32d2e;
+}
+
+.coin-moebius-admin .form-table td label {
+  margin-right: 16px;
+}

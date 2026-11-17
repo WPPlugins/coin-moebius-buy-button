@@ -1,0 +1,22 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "coin-moebius/cart",
+  "version": "1.0.0",
+  "title": "Coin Moebius Cart",
+  "category": "widgets",
+  "icon": "cart",
+  "description": "The cart button for your Coin Moebius store. Put it in your header so shoppers can find it.",
+  "keywords": ["cart", "basket", "checkout"],
+  "textdomain": "coin-moebius-buy-button",
+  "attributes": {
+    "label": { "type": "string", "default": "" }
+  },
+  "supports": {
+    "html": false,
+    "align": ["left", "center", "right"]
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./editor.css",
+  "render": "file:./render.php"
+}
