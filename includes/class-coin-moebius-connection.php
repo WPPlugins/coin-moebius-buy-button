@@ -87,16 +87,24 @@ final class Coin_Moebius_Connection {
 		return self::exchange( $parts[1], $pending['verifier'], is_string( $store_name ) ? $store_name : '' );
 	}
 
-	public static function disconnect() {
+	const DISCONNECT_CANCELLED       = 'cancelled';
+	const DISCONNECT_KEY_LEFT        = 'key_left';
+	const DISCONNECT_STILL_CONNECTED = 'still_connected';
+
+	public static function disconnect( $force = false ) {
 		$had_connection = is_array( get_option( self::OPTION ) );
 		$project_id     = self::project_id();
 		$api_key        = self::api_key();
-		$revoked        = ! $had_connection || ( null !== $project_id && null !== $api_key && self::revoke( $project_id, $api_key ) );
+		$key_readable   = null !== $project_id && null !== $api_key;
+		$revoked        = ! $had_connection || ( $key_readable && self::revoke( $project_id, $api_key ) );
+		if ( ! $revoked && $key_readable && ! $force ) {
+			return self::DISCONNECT_STILL_CONNECTED;
+		}
 		delete_option( self::OPTION );
 		delete_transient( self::PRODUCTS_CACHE );
 		delete_transient( self::FAILURE_CACHE );
 		delete_transient( self::pending_key() );
-		return $revoked;
+		return $revoked ? self::DISCONNECT_CANCELLED : self::DISCONNECT_KEY_LEFT;
 	}
 
 	public static function catalog( $refresh = false ) {

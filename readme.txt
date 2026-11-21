@@ -4,7 +4,7 @@ Tags: buy button, payments, checkout, cart, crypto
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -20,7 +20,7 @@ This plugin puts that buy button on your WordPress site without any code. Connec
 * **A shortcode for every other editor.** Classic editor, Divi, WPBakery, and any builder that takes shortcodes.
 * **An Elementor widget.** Drag in the buy button or the cart.
 * **A cart when you want one.** Turn the cart on in your Coin Moebius dashboard, then add the Cart block to your header or show it in a menu.
-* **A button that matches your site.** Use your theme's button colors, corners, and font in one click, or pick them yourself.
+* **A button that matches your site.** Use your theme's button colors, corners, and font in one click on a block theme, or pick them yourself.
 * **Works with speed plugins.** The button's script is left alone by WP Rocket, LiteSpeed Cache, Autoptimize, and SiteGround Optimizer, so it loads every time.
 
 You need a Coin Moebius account and a store with at least one product. Create your account at https://app.coinmoebius.com/signup. Your products, prices, and payment providers stay in your Coin Moebius dashboard. This plugin only places the buttons and styles them.
@@ -74,6 +74,10 @@ Yes, on WordPress.com plans that allow plugins.
 4. A shopper's cart, opened from the Cart block on the page.
 
 == Changelog ==
+
+= 1.0.2 =
+* Updates the buy button to version 3.3.7.
+* Disconnect now keeps the site connected when its key cannot be cancelled, so you can try again.
 
 = 1.0.1 =
 * Adds a link to create a Coin Moebius account.

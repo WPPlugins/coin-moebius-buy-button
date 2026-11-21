@@ -10,6 +10,6 @@ if ( ! defined( 'COIN_MOEBIUS_API_URL' ) ) {
 
 require_once __DIR__ . '/includes/class-coin-moebius-connection.php';
 
-Coin_Moebius_Connection::disconnect();
+Coin_Moebius_Connection::disconnect( true );
 delete_option( 'coin_moebius_style' );
 delete_option( 'coin_moebius_cart_menu' );

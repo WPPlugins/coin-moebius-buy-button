@@ -114,8 +114,11 @@ final class Coin_Moebius_Admin {
 	public static function disconnect() {
 		self::require_admin();
 		check_admin_referer( 'coin_moebius_disconnect' );
-		if ( Coin_Moebius_Connection::disconnect() ) {
+		$outcome = Coin_Moebius_Connection::disconnect();
+		if ( Coin_Moebius_Connection::DISCONNECT_CANCELLED === $outcome ) {
 			self::notice( 'success', __( 'This site is disconnected and its key is cancelled.', 'coin-moebius-buy-button' ) );
+		} elseif ( Coin_Moebius_Connection::DISCONNECT_STILL_CONNECTED === $outcome ) {
+			self::notice( 'error', __( 'This site is still connected, because we could not reach Coin Moebius to cancel its key. Please try again.', 'coin-moebius-buy-button' ) );
 		} else {
 			self::notice( 'warning', __( 'This site is disconnected, but its key could not be cancelled. Please delete it in your Coin Moebius dashboard under API keys.', 'coin-moebius-buy-button' ) );
 		}
