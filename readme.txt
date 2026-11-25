@@ -4,7 +4,7 @@ Tags: buy button, payments, checkout, cart, crypto
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -74,6 +74,9 @@ Yes, on WordPress.com plans that allow plugins.
 4. A shopper's cart, opened from the Cart block on the page.
 
 == Changelog ==
+
+= 1.0.3 =
+* Updates the buy button to version 3.3.8.
 
 = 1.0.2 =
 * Updates the buy button to version 3.3.7.
